@@ -1,0 +1,6 @@
+"notify_event_created_title" = "New invitation to an event";
+"notify_event_updated_title" = "Event updated";
+"notify_event_deleted_title" = "Event canceled";
+"notify_new_media_title" = "New photos or videos have been uploaded";
+
+"single_string_body" = "%@"

@@ -1,0 +1,30 @@
+h3 {
+    @apply h3 my-4 text-left;
+}
+
+p {
+    @apply mb-4;
+}
+
+ul {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+li {
+    @apply mb-2;
+}
+
+table {
+    @apply mb-6;
+}
+
+th,
+tr,
+td {
+    @apply text-left text-sm sm:text-base border border-2 border-collapse border-black p-2 sm:p-4;
+}
+
+a {
+    @apply underline font-medium text-primary-500 hover:text-secondary-500;
+}

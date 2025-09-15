@@ -1,0 +1,1387 @@
+{
+  "@@authorOfThisFile": "François Boniface, all rights reserved",
+  "add": "Add",
+  "cancel": "Cancel",
+  "change": "Change",
+  "close": "Close",
+  "confirm": "Confirm",
+  "copy": "copy",
+  "create": "Create",
+  "delete": "Delete",
+  "deleted": "Deleted",
+  "download": "Download",
+  "edit": "Edit",
+  "error": "Error",
+  "image": "Image",
+  "leave": "Leave",
+  "maybe": "Maybe",
+  "more": "More",
+  "name": "Name",
+  "no": "No",
+  "options": "Options",
+  "organizer": "Organizer",
+  "people": "People",
+  "rename": "Rename",
+  "title": "Title",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "search": "Search",
+  "settings": "Settings",
+  "unknown": "Unknown",
+  "update": "Update",
+  "yes": "Yes",
+  "yesterday": "Yesterday",
+  "you": "You",
+  "errorOccurred": "An error occured",
+  "@errorOccurred": {
+    "description": "Generic error message for snackbars"
+  },
+  "enterPhone": "Enter your phone number to continue:",
+  "@enterPhone": {
+    "description": "Text above phone number input"
+  },
+  "badNumber": "Invalid phone number",
+  "@badNumber": {
+    "description": "Error text of input decoration when sending the OTP fails"
+  },
+  "enterOTP": "Enter the code you received by SMS to verify your phone number:",
+  "@enterOTP": {
+    "description": "Text of OTP screen (PIN Screen)"
+  },
+  "invalidOTP": "Invalid code",
+  "@invalidOTP": {
+    "description": "Warning message in snackbar when wrong OTP/PIN has been entered"
+  },
+  "signupScreenTitle": "What's your name?",
+  "@signupScreenTitle": {
+    "description": "Title of screen where the user enters his names"
+  },
+  "phone": "Phone number",
+  "@phone": {
+    "description": "Hint for phone number form field"
+  },
+  "firstname": "First name",
+  "@firstname": {
+    "description": "Hint for first name form field"
+  },
+  "lastname": "Last name",
+  "@lastname": {
+    "description": "Hint for last name number form field"
+  },
+  "invalidField": "Invalid field",
+  "@invalidField": {
+    "description": "Error message of input decoration on first and last name"
+  },
+  "createAccount": "Create account",
+  "@createAccount": {
+    "description": "Account creation button label"
+  },
+  "termsText": "By clicking Create account, you agree to our ",
+  "@termsText": {
+    "description": "Text preceding the link to the terms"
+  },
+  "termsLinkTitle": " Terms",
+  "@termsLinkTitle": {
+    "description": "Displayed text of the link to the terms"
+  },
+  "termsLinkUrl": "https://weavus.app/terms",
+  "@termsLinkUrl": {
+    "description": "Url of the terms in English"
+  },
+  "privacyText": "Learn how we process your data in our ",
+  "@privacyText": {
+    "description": "Text preceding the link to the privacy policy"
+  },
+  "privacyLinkTitle": " Privacy Policy",
+  "@privacyLinkTitle": {
+    "description": "Displayed text of the link to the privacy policy"
+  },
+  "privacyLinkUrl": "https://weavus.app/privacy",
+  "@privacyLinkUrl": {
+    "description": "Url of the privacy policy in English"
+  },
+  "signupError": "Registration failed, please try again",
+  "@signupError": {
+    "description": "Snackbar message on signup error"
+  },
+  "noInternetConnection": "No internet connection",
+  "@noInternetConnection": {
+    "description": "Snackbar message when there is a connection issue with the server"
+  },
+  "welcomeScreen1Title": "{name}, welcome to Weavus ✨",
+  "@welcomeScreen1Title": {
+    "description": "Title of first welcome screen the user sees after siging up",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "welcomeScreen1AddPicture": "Add a profile picture",
+  "@welcomeScreen1AddPicture": {
+    "description": "Label of button in first welcome screen to add a profile picture"
+  },
+  "welcomeScreen1ChangePicture": "Change my profile picture",
+  "@welcomeScreen1AddPicture": {
+    "description": "Label of button in first welcome screen to change profile picture"
+  },
+  "welcomeScreen2Title": "Your social life, the real one",
+  "@welcomeScreen2Title": {
+    "description": "Title of second welcome screen"
+  },
+  "welcomeScreen2Body": "Your friends, your events, your memories: what really matters",
+  "@welcomeScreen2Body": {
+    "description": "Body of second welcome screen. A feeling of focusing on what really matters in life."
+  },
+  "welcomeScreen3Title": "All you need in one place",
+  "@welcomeScreen3Title": {
+    "description": "Title of 3rd welcome screen the user sees after siging up. Should convey the feeling that all is taken care of."
+  },
+  "welcomeScreen3Body": "Chat, expenses, photo album, lists, no need to juggle between apps",
+  "@welcomeScreen3Body": {
+    "description": "Body of second welcome screen"
+  },
+  "welcomeScreen4Title": "Respect as a core principle",
+  "@welcomeScreen4Title": {
+    "description": "Title of 4th welcome screen."
+  },
+  "welcomeScreen4Body": "We have no intention of selling your data or your attention",
+  "@welcomeScreen4Body": {
+    "description": "Body of 4th welcome screen."
+  },
+  "welcomeScreen5Title": "Be careful to allow notifications",
+  "@welcomeScreen5Title": {
+    "description": "Title of 5th welcome screen. A nudge to push the user to allow notifications."
+  },
+  "welcomeScreen5Body": "We don't seek your attention but your friends do",
+  "@welcomeScreen4Body": {
+    "description": "Body of 5th welcome screen. A friendly justification to the above"
+  },
+  "welcomeScreen5AllowNotifications": "Allow notifications",
+  "@welcomeScreen5AllowNotifications": {
+    "description": "Button label of footer of 5th welcome screen, to trigger a request for notifications permission."
+  },
+  "welcomeScreen5NotificationsAllowed": "Notifications are allowed ✅",
+  "@welcomeScreen5NotificationsAllowed": {
+    "description": "Text displayed instead of above button if notifications are already allowed."
+  },
+  "introMessage1": "Hey, over here 👋",
+  "@introMessage1": {
+  "description": "First intro message the user receives after signing up but after welcome screens. It should entice the user to open the special chat"
+  },
+  "introMessage2": "This is a discussion space between you and the Weavus team",
+  "@introMessage2": {
+    "description": "2nd intro message"
+  },
+  "introMessage3": "We will send you messages through this channel, and you can write to us to give feedback or suggest improvements. This is the right place to complain 😉",
+  "@introMessage3": {
+    "description": "3rd intro message"
+  },
+  "introMessage4": "Weavus is a young app and we truly value your feedback",
+  "@introMessage4": {
+    "description": "4th intro message"
+  },
+  "introMessage5": "And if you like Weavus, support us by leaving 5 stars and a nice review on the stores ❤️",
+  "@introMessage5": {
+    "description": "4th intro message"
+  },
+  "eventsTab": "Events",
+  "@eventsTab": {
+    "description": "Name of events tab"
+  },
+  "chatsTab": "Chats",
+  "@chatsTab": {
+    "description": "Name of chats tab"
+  },
+  "postedAnImageMessage": "{authorName} posted a new image",
+  "@postedAnImageMessage": {
+    "description": "Placeholder message to show in the chat list when the last message is an image message",
+    "placeholders": {
+      "authorName": {}
+    }
+  },
+  "deletedAMessage": "{authorName} deleted a message",
+  "@deletedAMessage": {
+    "description": "Placeholder message to show in the chat list when the last message was deleted",
+    "placeholders": {
+      "authorName": {}
+    }
+  },
+  "galleryTab": "Gallery",
+  "@galleryTab": {
+    "description": "Name of gallery tab"
+  },
+  "expensesTab": "Expenses",
+  "@expensesTab": {
+    "description": "Name of expenses tab"
+  },
+  "exploreTab": "Explore",
+  "@exploreTab": {
+    "description": "Name of explore tab"
+  },
+  "accountTab": "Account",
+  "@accountTab": {
+    "description": "Name of account tab"
+  },
+  "upcomingEvents": "Upcoming",
+  "@upcomingEvents": {
+    "description": "In events page, tab name for upcoming events"
+  },
+  "pastEvents": "Past",
+  "@pastEvents": {
+    "description": "In events page, tab name for past events"
+  },
+  "eventCardAllDay": "All day",
+  "@eventAllDay": {
+    "description": "Text in EventCard when displayed when the event is today all day"
+  },
+  "eventsSoonSectionTitle": "It's coming up soon!",
+  "@eventsSoonSectionTitle": {
+    "description": "In main events page, section title for events in less that two weeks"
+  },
+  "eventsNoDateSectionTitle": "Date TBD",
+  "@eventsNoDateSectionTitle": {
+    "description": "In main events page, section title for events without dates"
+  },
+  "comingSoon": "Coming soon",
+  "@comingSoon": {
+    "description": "Message for unimplemented features"
+  },
+  "eventsPlaceholder": "Time to fill this calendar 🍻",
+  "@noEventPlaceholder": {
+    "description": "Placeholder message for upcoming events tab"
+  },
+  "eventsPlaceholderPast": "You will find your past events here ⌛",
+  "@eventsPlaceholderPast": {
+    "description": "Placeholder message for past events tab"
+  },
+  "eventsPlaceholderHidden": "Hidden events will appear here",
+  "@eventsPlaceholderHidden": {
+    "description": "Placeholder message for hidden events"
+  },
+  "generalGalleryPlaceholder": "Here you will find the souvenir photos shared in your events 🌄",
+  "@generalGalleryPlaceholder": {
+    "description": "Placeholder message for when the general gallery is empty"
+  },
+  "tabDoesNotExist": "Tab does not exist",
+  "@tabDoesNotExist": {
+    "description": "Message if a user lands on a tab index that is not supposed to exist"
+  },
+  "joinButtonLabel": "Join",
+  "@joinButtonLabel": {
+    "description": "Button label to join an event or group by link"
+  },
+  "joinScreenTitle": "Join an event or a group",
+  "@joinScreenTitle": {
+    "description": "Appbar title of the screen to join an event or group by link"
+  },
+  "joinFetching": "Fetching",
+  "@joinFetching": {
+    "description": "Text displayed in loading screen while the linked event/group is being fetched."
+  },
+  "joinInvalidPublicId": "Clipboard content is not a valid event or group id",
+  "@joinInvalidPublicId": {
+    "description": "Snackbar message when trying to join an event or group by id but the clipboard content is not a valid public id"
+  },
+  "joinPasteLinkHere": "Paste the link here",
+  "@joinPasteLinkHere": {
+    "description": "TextField hint for the user to paste the link to an event or group he/she wants to join"
+  },
+  "joinNoCorrespondance": "This links doesn't correspond to any event or group",
+  "@joinNoCorrespondance": {
+    "description": "Large text in LinkedEvent indicating that the search failed. Equivalent to a 404 page."
+  },
+  "joinSuccessMessage": "You joined {name}",
+  "@joinSuccessMessage": {
+    "description": "Snackbar message when user succesfully joins an event or group",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "eventCreateButtonLabel": "Create an event",
+  "@eventCreateButtonLabel": {
+    "description": "Label of button to create an event"
+  },
+  "eventDelete": "Delete event",
+  "@eventDelete": {
+    "description": "Label of button to delete an event"
+  },
+  "eventDeleteDialogTitle": "Delete this event?",
+  "@eventDeleteDialogTitle": {
+    "description": "Title of confirmation dialog when deleting an event"
+  },
+  "eventDeleteDialogContent": "All of its data will be deleted and lost to all users.",
+  "@eventDeleteDialogContent": {
+    "description": "Content of confirmation dialog when deleting an event"
+  },
+  "eventDeleteDialogConfirm": "Yes, delete this event",
+  "@eventDeleteDialogConfirm": {
+    "description": "Label of confirmation button in confirmation dialog when deleting an event"
+  },
+  "eventDeleteConfirmed": "Event deleted",
+  "@eventDeleteConfirmed": {
+    "description": "Snackbar message to confirm event deletion"
+  },
+  "eventDeleteFailed": "Failed to delete event, please try again",
+  "@eventDeleteFailed": {
+    "description": "Snackbar message when event event deletion has failed"
+  },
+  "organizeBy": "Organized by",
+  "@organizeBy": {
+    "description": "Text to place before list of organizer's name in event info"
+  },
+  "organizeByAndMore": "and {number} more",
+  "@organizeByAndMore": {
+    "description": "Text to end organizers list when it's too long",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "organizedCollectively": "Organized collectively",
+  "@organizedCollectively": {
+    "description": "Text in event main info when the event is organised in a decentralised way"
+  },
+  "managedCollectively": "Managed collectively",
+  "@organizedCollectively": {
+    "description": "Text in group main info when the group is managed in a decentralised way"
+  },
+  "copyLink": "Copy link",
+  "@copyLink": {
+    "description": "Button label to copy event link to clipboard"
+  },
+  "eventLinkCopied": "Event link copied",
+  "@eventLinkCopied": {
+    "description": "Snackbar message when the user click the link icon on the event screen"
+  },
+  "eventSettingsQuickActionsHeader": "Quick actions",
+  "@eventSettingsQuickActionsHeader": {
+    "description": "Header for quick actions section in event settings"
+  },
+  "eventSettingsNotificationsHeader": "Notifications and visibility",
+  "@eventSettingsNotificationsHeader": {
+    "description": "Header for Notifications and visibility section in event settings"
+  },
+  "eventSettingsNotificationsSwitch": "Receive notifications",
+  "@eventSettingsNotificationsSwitch": {
+    "description": "Switch label in event settings to enable/disable notifications"
+  },
+  "eventSettingsVisibilitySwitch": "Visible in main screens",
+  "@eventSettingsVisibilitySwitch": {
+    "description": "Switch label in event settings to enable/disable visibility in main screens"
+  },
+  "eventSettingsOrganizationHeader": "Organization",
+  "@eventSettingsOrganizationHeader": {
+    "description": "Section title in event settings for selecting organization mode"
+  },
+  "eventSettingsOrganizationCollectiveTitle": "Collective",
+  "@eventSettingsOrganizationCollectiveTitle": {
+    "description": "Label of option in event settings for selecting collective organization"
+  },
+  "eventSettingsOrganizationCollectiveSubtitle": "Everyone has the same rights",
+  "@eventSettingsOrganizationCollectiveSubtitle": {
+    "description": "Subtext of option in event settings for selecting collective organization"
+  },
+  "eventSettingsOrganizationCentralizedTitle": "Centralized",
+  "@eventSettingsOrganizationCentralizedTitle": {
+    "description": "Label of option in event settings for selecting centralized organization"
+  },
+  "eventSettingsOrganizationCentralizedSubtitle": "Guests have limited rights",
+  "@eventSettingsOrganizationCentralizedSubitle": {
+    "description": "Subtext of option in event settings for selecting centralized organization"
+  },
+  "eventSettingsOrganizationCentralizedSubtitleGroup": "Members have limited rights",
+  "@eventSettingsOrganizationCentralizedSubtitleGroup": {
+    "description": "Subtext of option in group settings for selecting centralized organization"
+  },
+  "eventSettingsOrganizationDetails": "In both cases, only organizers can change the organization mode or delete the event.",
+  "@eventSettingsOrganizationDetails": {
+    "description": "In event settings, text below the choice of organization mode to give additional information."
+  },
+  "eventSettingsOrganizationDetailsGroup": "In both cases, only admins can change the organization mode or delete the group.",
+  "@eventSettingsOrganizationDetails": {
+    "description": "In group settings, text below the choice of organization mode to give additional information."
+  },
+  "eventSettingsPermissionsHeader": "Guests' permissions",
+  "@eventSettingsPermissionsHeader": {
+    "description": "In event settings, section title for guests rights"
+  },
+  "eventSettingsPermissionsHeaderGroups": "Members' permissions",
+  "@eventSettingsPermissionsHeaderGroups": {
+    "description": "In group settings, section title for non-admin members rights"
+  },
+  "eventSettingsPermissionsDetails": "Guests cannot edit the event's information, or create polls or lists.",
+  "@eventSettingsPermissionsDetails": {
+    "description": "In event settings, section title for guests rights"
+  },
+  "eventSettingsPermissionsDetailsGroups": "Members cannot edit the groups's information, or create polls or lists.",
+  "@eventSettingsPermissionsDetailsGroups": {
+    "description": "In group settings, section title for non-admin members' rights"
+  },
+  "eventSettingsGuestsCanSeeGuests": "See guests",
+  "@eventSettingsGuestsCanSeeGuests": {
+    "description": "In event settings, switch label to let or not guests see other guests"
+  },
+  "eventSettingsGuestsCanInvite": "Invite other people",
+  "@eventSettingsGuestsCanInvite": {
+    "description": "In event settings, switch label to let or not guests invite other people"
+  },
+  "eventSettingsGuestsCanSendMessages": "Send messages and share photos or videos",
+  "@eventSettingsGuestsCanSendMessages": {
+    "description": "In event settings, switch label to let or not guests send messages and share photos and videos in the gallery"
+  },
+  "eventSettingsRiskyActions": "Risky actions",
+  "@eventSettingsVisibilitySwitch": {
+    "description": "Header for Risky actions section in event settings"
+  },
+  "participationInitial": "Reply",
+  "@participationInitial": {
+    "description": "Label when user has not replied yet"
+  },
+  "going": "Going",
+  "@going": {
+    "description": "Label when user has confirmed participation"
+  },
+  "notGoing": "Not going",
+  "@notGoing": {
+    "description": "Label when user has declined invitation"
+  },
+  "rsvpToSee": "RSVP to see this page 🤓",
+  "@rsvpToSee": {
+    "description": "Text on placholder page that blocs the view of some event pages while the user has not replied"
+  },
+  "replyFailed": "Could not save reply",
+  "@replyFailed": {
+    "description": "Snackbar message when reply to event failed"
+  },
+  "eventInfoTab": "Info",
+  "@eventInfoTab": {
+    "description": "Name of event info tab"
+  },
+  "syncFailedWarning": "Information may not be up-to-date",
+  "@syncFailedWarning": {
+    "description": "Snackbar warning when event or group sync failed"
+  },
+  "dateWithTime": "{dateString} at {timeString}",
+  "@dateStartTime": {
+    "description": "String used to communicate date and time when an event has no end date nor time",
+    "placeholders": {
+      "dateString": {},
+      "timeString": {}
+    }
+  },
+  "timeRange": "from {startString} to {endString}",
+  "@timeRange": {
+    "description": "String used to communicate start and end time when start and end date are the same",
+    "placeholders": {
+      "startString": {},
+      "endString": {}
+    }
+  },
+  "dateRange": "from {startString} to {endString}",
+  "@dateRange": {
+    "description": "String used to communicate a date range. Differs from timeRange in some languages like French",
+    "placeholders": {
+      "startString": {},
+      "endString": {}
+    }
+  },
+  "dateNotDefined": "Date not defined",
+  "@dateNotDefined": {
+    "description": "String displayed instead of the date of an event when it is not defined"
+  },
+  "locationNotDefined": "Location not defined",
+  "@locationNotDefined": {
+    "description": "String displayed instead of the location of an event when it is not defined"
+  },
+  "locationCopied": "Location copied",
+  "@locationCopied": {
+    "description": "Snackbar message informing the user that the event location has been copied to the clipboard"
+  },
+  "leaveEventDialogTitle": "Do you really want to leave this event?",
+  "@leaveEventDialogTitle": {
+    "description": "Title of dialog when the user has pressed the leave button in an event"
+  },
+  "leaveEventDialogContent": "You will lose access to it entirely, unless you are invited again.",
+  "@leaveEventDialogContent": {
+    "description": "Content of dialog when the user has pressed the leave button in an event"
+  },
+  "leaveEventDialogConfirm": "Yes, leave this event",
+  "@leaveEventDialogConfirm": {
+    "description": "Label of confirm button in the dialog when the user has pressed the leave button in an event"
+  },
+  "leftEvent": "You have left the event",
+  "@leftEvent": {
+    "description": "Snackbar messsage when the user has successfully left an event"
+  },
+  "invitedSheetTitle": "{numInvited} invited,  {numParticipants} participants",
+  "@invitedSheetTitle": {
+    "description": "Title of bottom sheet indicating event replies",
+    "placeholders": {
+      "numInvited": {},
+      "numParticipants": {}
+    }
+  },
+  "makeOrganizer": "Add to organizers",
+  "@makeOrganizer": {
+    "description": "Option label to give a user admin rights on a given event"
+  },
+  "unmakeOrganizer": "Remove from organizers",
+  "@unmakeOrganizer": {
+    "description": "Option label to withdraw admin rights on a given event from a user"
+  },
+  "makeAdmin": "Make admin",
+  "@makeAdmin": {
+    "description": "Option label to give a user admin rights on a given group"
+  },
+  "unmakeAdmin": "Remove admin rights",
+  "@unmakeAdmin": {
+    "description": "Option label to withdraw admin rights on a given group from a user"
+  },
+  "changeAdminFailed": "Failed to change admin status",
+  "@changeAdminFailed": {
+    "description": "Snackbar message when operation to give or remove admin rights fails"
+  },
+  "eventEditDatesPlaceholder": "Don't know the date yet? Leave it empty 👍",
+  "@eventEditDatesPlaceholder": {
+    "description": "Placeholder text in event edit when no date has been set"
+  },
+  "eventEditOrganizers": "Organizers",
+  "@eventEditOrganizers": {
+    "description": "Tile label to edit organizers in event edit/creation"
+  },
+  "eventEditInvited": "Invited",
+  "@eventEditInvited": {
+    "description": "Tile label to edit invited people in event edit/creation"
+  },
+  "invited": "Invited: {numInvited}",
+  "@invited": {
+    "description": "Section name for invited in event creation",
+    "placeholders": {
+      "numInvited": {}
+    }
+  },
+  "newEvent": "New event",
+  "@newEvent": {
+    "description": "Screen title when creating a new event"
+  },
+  "editEvent": "Edit event",
+  "@editEvent": {
+    "description": "Screen title when editing an event"
+  },
+  "eventCreated": "Event created",
+  "@eventCreated": {
+    "description": "Snackbar confirmation message after event creation"
+  },
+  "eventCreationFailed": "Creation failed",
+  "@eventCreationFailed": {
+    "description": "Snackbar message on event creation error"
+  },
+  "sendEventUpdate": "Save",
+  "@sendEventUpdate": {
+    "description": "Button label to save event modification"
+  },
+  "eventUpdated": "Modification saved",
+  "@eventUpdated": {
+    "description": "Snackbar message in case of successful event/group update"
+  },
+  "eventUpdateFailed": "Could not save changes",
+  "@eventUpdateFailed": {
+    "description": "Snackbar message on event update error"
+  },
+  "eventNeedsTitle": "A title is required",
+  "@eventNeedsTitle": {
+    "description": "Snackbar warning when the user tries to create an event without a title"
+  },
+  "endBeforeStart": "End cannot be before start",
+  "@endBeforeStart": {
+    "description": "Warning text when end datetime is before start datetime in event edition"
+  },
+  "location": "Location",
+  "@location": {
+    "description": "Label for event location"
+  },
+  "eventDescription": "Description",
+  "@eventDescription": {
+    "description": "Name of section that holds event description in event info"
+  },
+  "allDay": "All day",
+  "@allDay": {
+    "description": "Checkbox label for turning on all day option when creating an event"
+  },
+  "chooseTheDates": "Choose the date(s)",
+  "@allDay": {
+    "description": "Button label for selecting a date range when all day is active"
+  },
+  "startDate": "Start date",
+  "@startDate": {
+    "description": "Label when selecting event start date"
+  },
+  "endDate": "End date",
+  "@endDate": {
+    "description": "Label when selecting event end date"
+  },
+  "startTime": "Start time",
+  "@startTime": {
+    "description": "Label when selecting event start time"
+  },
+   "pickATime": "Pick a time",
+  "@pickATime": {
+    "description": "Title of time picker dialog"
+  },
+  "endTime": "End time",
+  "@endTime": {
+    "description": "Label when selecting event end time"
+  },
+  "endTimeUndefined": "we'll see",
+  "@endTimeUndefined": {
+    "description": "Placeholder text to let user not define an end time"
+  },
+  "groupsTabTitle": "Groups",
+  "@groupsTabTitle": {
+    "description": "Title of groups tab"
+  },
+  "groupsPlaceholder": "Bring your friends 🔥",
+  "@groupsPlaceholder": {
+    "description": "Placeholder text for groups tab"
+  },
+  "groupsCreateButtonLabel": "Create a group",
+  "@groupCreateButtonLabel": {
+    "description": "Button label to create a new group"
+  },
+  "groupsManagedBy": "Managed by",
+  "@groupsManagedBy": {
+    "description": "Text before listing the admins of a group"
+  },
+  "groupsNumMembers" : "{count, plural, zero{0 member} one{1 member} other{{count} members}}",
+  "@groupsNumMembers" : {
+    "description" : "Text stating the number of members of a group",
+    "placeholders": {
+        "count": {}
+    }
+  },
+  "groupsCreateTitle": "New group",
+  "@groupsCreateTitle": {
+    "description": "AppBar title of group creation screen"
+  },
+  "groupsCreateNameHint": "Name of the group",
+  "@groupsCreateNameHint": {
+    "description": "TextField hint for the group name in group creation screen"
+  },
+  "groupsEditAdmins": "Admins",
+  "@groupsEditAdmins": {
+    "description": "Section label for the admins of the group in group edit screen"
+  },
+  "groupsEditMembers": "Members",
+  "@groupsEditMembers": {
+    "description": "Section label for the non-admin members of the group in group edit screen"
+  },
+  "groupsAdminLabel": "Admin",
+  "@groupsAdminLabel": {
+    "description": "Label designating a member of the group with admin rights"
+  },
+  "groupCreated": "Group created",
+  "@groupCreated": {
+    "description": "Snackbar confirmation message after group creation"
+  },
+  "groupsQuitDialogTitle": "Do you really want to leave this group?",
+  "@groupsQuitDialogTitle": {
+    "description": "Title of confirmation dialog to leave a group"
+  },
+  "groupsQuitDialogConfirm": "Yes, leave this group",
+  "@groupsQuitDialogConfirm": {
+    "description": "Label of button to confirm leaving a group"
+  },
+  "groupsQuitSnackbarMessage": "You leaved the group",
+  "@groupsQuitSnackbarMessage": {
+    "description": "Snackbar message upon successfully leaving a group"
+  },
+  "groupsDelete": "Delete group",
+  "@groupsDelete": {
+    "description": "Label of button to permanently delete a group"
+  },
+  "groupsDeleteDialogTitle": "Do you really want to delete this group?",
+  "@groupsDeleteDialogTitle": {
+    "description": "Title of confirmation dialog to delete a group"
+  },
+  "groupsDeleteDialogContent": "All of its data will be erased and lost to all members.",
+  "@groupsDeleteDialogConfirm": {
+    "description": "Content of confirmation dialog when the user wants to delete a group"
+  },
+  "groupsDeleteDialogConfirm": "Yes, delete this group",
+  "@groupsDeleteDialogConfirm": {
+    "description": "Label of button to confirm deleting a group"
+  },
+  "groupsDeletedSnackbarMessage": "Group deleted",
+  "@groupsDeletedSnackbarMessage": {
+    "description": "Snackbar message upon successfully deleting a group"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "title of profile screen"
+  },
+  "saveUpdates": "Save updates",
+  "@saveUpdates": {
+    "description": "Button label to save profile updates"
+  },
+  "logout": "Log out",
+  "@logout": {
+    "description": "Button label to log out"
+  },
+  "logoutDialogTitle": "Are you sure you want to log out?",
+  "@logoutDialogTitle": {
+    "description": "Dialog title when a user presses the log out button"
+  },
+  "logoutDialogContent": "You won't receive any invitation, message or other update until you log back in.",
+  "@logoutDialogContent": {
+    "description": "Dialog content when a user presses the log out button"
+  },
+  "logoutDialogStay": "No, I stay",
+  "@logoutDialogStay": {
+    "description": "Logout dialog option to cancel and stay"
+  },
+  "logoutDialogConfirm": "Yes, log out",
+  "@logoutDialogConfirm": {
+    "description": "Logout dialog option to confirm disconnection"
+  },
+  "loggedOutMessage": "Disconnected",
+  "@loggedOutMessage": {
+    "description": "Snackbar message after the user was successfully logged out"
+  },
+
+  "deleteMyAccount": "Delete my account",
+  "@deleteMyAccount": {
+    "description": "Button label to delete user account"
+  },
+  "deleteAccountFailed": "Account deletion failed",
+  "@deleteAccountFailed": {
+    "description": "Snackbar error message upon failed account deletion request"
+  },
+  "accountDeleted": "Account deleted",
+  "@accountDeleted": {
+    "description": "Snackbar success message upon successful account deletion request"
+  },
+  "deleteAccountFirstDialogTitle": "Delete your account?",
+  "@deleteAccountFirstDialogTitle": {
+    "description": "Title of the first dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountFirstDialogContent": "If you confirm, we will make your account as to be deleted.\n\nIf you don't log in again for 14 days, your personal information will be permanently deleted and you will lose access to your events.\n\nYour data will be deleted or not depending on your choice in the next dialog.\n\nIf you log in in the next 14 days, the deletion will be cancelled.",
+  "@deleteAccountFirstDialogContent": {
+    "description": "Content of the first dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountFirstDialogConfirm": "I understand and I confirm that I want to delete my account",
+  "@deleteAccountFirstDialogConfirm": {
+    "description": "Label of confirm button of the first dialog shown after the user has clicked on the button to delete his account"
+  },
+
+  "deleteAccountDataDialogTitle": "Delete your data?",
+  "@deleteAccountDataDialogTitle": {
+    "description": "Title of the second dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountDataDialogContent": "If you want to, we can also delete all of your sent messages and shared media files. The effect will be the same as if you deleted them yourself manually. This could cause your friends to lose access to precious photos or important messages, which is why we prefer to ask you. If you choose not to delete them, any user with access to a photo or video shared by you will be able to delete it.\n\nWe cannot delete other types of data associated with your account, such as expenses and RSVPs, as it would prevent Weavus from working properly for other users. However, since your personal information will be erased from our servers, your contacts will see an anonymous user.",
+  "@deleteAccountDataDialogContent": {
+    "description": "Content of the second dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountDataDialogConfirmDeleteData": "Delete my account and my data",
+  "@deleteAccountDataDialogConfirmDeleteData": {
+    "description": "Label of confirm button to delete data in the second dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountDataDialogConfirmKeepData": "Delete my account but no my data",
+  "@deleteAccountDataDialogConfirmKeepData": {
+    "description": "Label of confirm button to not delete data in the second dialog shown after the user has clicked on the button to delete his account"
+  },
+
+  "deleteAccountLastDialogTitle": "Are you certain?",
+  "@deleteAccountLastDialogTitle": {
+    "description": "Title of the last dialog shown after the user has clicked on the button to delete his account"
+  },
+  "deleteAccountLastDialogContentDeleteData": "You will delete your account and all of your sent messages and shared media files.",
+  "@deleteAccountLastDialogContentDeleteData": {
+    "description": "Content of the last dialog shown after the user has clicked on the button to delete his account, in case the user wants to not delete his data."
+  },
+  "deleteAccountLastDialogContentKeepData": "You will delete your account but not your data.",
+  "@deleteAccountLastDialogContent": {
+    "description": "Content of the last dialog shown after the user has clicked on the button to delete his account, in case the user wants to not delete his data."
+  },
+  "deleteAccountLastDialogContentCancelIfLogin": "You will be logged out. Remember, you just have to log in again in the next 14 days to cancel the deletion of your account.",
+  "@deleteAccountLastDialogContent": {
+    "description": "Content of the last dialog shown after the user has clicked on the button to delete his account"
+  },
+  "infoUpdated": "Information updated",
+  "@infoUpdated": {
+    "description": "Snackbar message when updating user info"
+  },
+  "userEditFailed": "Modifications could not be saved",
+  "@userEditFailed": {
+    "description": "Snackbar message when user edit fails (info or profile pic)"
+  },
+  "profilePicture": "Profile picture",
+  "@profilePicture": {
+    "description": "Dialog title when clicking on avatar in profile page"
+  },
+  "profilePictureGallery": "Select in gallery",
+  "@profilePictureGallery": {
+    "description": "Dialog option to pick a profile picture from gallery"
+  },
+  "profilePictureCamera": "Take a picture",
+  "@profilePictureCamera": {
+    "description": "Dialog option to take a profile picture with the camera"
+  },
+  "preferences": "Preferences",
+  "@preferences": {
+    "description": "Title of profile page section to set preferences"
+  },
+  "profileNotificationsAllowed": "Notifications allowed",
+  "@profileNotificationsAllowed": {
+    "description": "Label of notification tile in profile page when they are allowed"
+  },
+  "profileNotificationsNotAllowed": "Notifications blocked",
+  "@profileNotificationsNotAllowed": {
+    "description": "Label of notification tile in profile page when they are not allowed"
+  },
+  "profilePreferredCurrency": "Default currency",
+  "@profilePreferredCurrency": {
+    "description": "Label of tile to set preferered currency in profile page"
+  },
+  "cloudStorageUsage": "Cloud storage usage",
+  "@cloudStorageUsage": {
+    "description": "Title of profile page section that tells the user how much cloud storage he/she uses."
+  },
+  "personalInfo": "Personal information",
+  "@personalInfo": {
+    "description": "Title of profile page section to set personal information"
+  },
+  "contacts": "Contacts",
+  "@contacts": {
+    "description": "Title of contacts page and label of the button leading to that page"
+  },
+  "contactsPlaceholder": "You don't have any contact yet.\n\n Your contacts are :\n\n\u00b7 If you granted Weavus access to your device contacts, those with a Weavus account \n\n\u00b7 Users with at least one event in common with you\n\nTo add people, send them the link to an event or to a group!",
+  "@contactsPlaceholder": {
+    "description": "Placeholder text in contacts page if the user does not have any contact"
+  },
+  "contactsDialogTitle": "Information on contacts",
+  "@contactsDialogTitle": {
+    "description": "Title of dialog informing users on contacts data"
+  },
+  "contactsDialogContent": "Weavus will ask for permission to access your contacts.\n\nIf you grant it, Weavus will send the phone numbers (only) of your contacts to its servers to search for matching users. Those are only used for the time of the seach and are not saved.\n\nIf you don't grant permission, you'll still be able to add contacts by inviting people to events by link. You can also change this setting in your phone's settings.",
+  "@contactsDialogContent": {
+    "description": "Content of dialog informing users on contacts data"
+  },
+  "contactsDialogConfirm": "Understood",
+  "@contactsDialogConfirm": {
+    "description": "Label of button to close dialog informing users on contacts data"
+  },
+  "hiddenEvents": "Hidden events",
+  "@hiddenEvents": {
+    "description": "Title of page where the user can find the events he or she has hidden."
+  },
+  "faqButtonLabel": "FAQ",
+  "@faqButtonLabel": {
+    "description": "Label of button to open the FAQ page"
+  },
+  "faqUrl": "https://weavus.app/en/faq",
+  "@faqUrl": {
+    "description": "Url of the FAQ page in English"
+  },
+  "profileThemeModeTileLabel": "Theme",
+  "@profileThemeModeTileLabel": {
+    "description": "Label of theme tile in profile page"
+  },
+  "profileThemeModeDialogTitle": "Choose a theme",
+  "@profileThemeModeDialogTitle": {
+    "description": "Title of dialog select theme mode in profile page"
+  },
+  "profileThemeModeLight": "Light",
+  "@profileThemeModeLight": {
+    "description": "Label of radio button to select light theme mode in profile page"
+  },
+  "profileThemeModeDark": "Dark",
+  "@profileThemeModeDark": {
+    "description": "Label of radio button to select dark theme mode in profile page"
+  },
+  "profileThemeModeSystem": "System",
+  "@profileThemeModeSystem": {
+    "description": "Label of radio button in profile page to set light or dark theme mode based on system settings"
+  },
+  "eventChatTab": "Chat",
+  "@eventChatTab": {
+    "description": "Name of chat tab in Event screen"
+  },
+  "chatPlaceholder": "There are no messages yet",
+  "@chatPlaceholder": {
+    "description": "Placeholder text when the chat is empty"
+  },
+  "messageTransmissionError": "Error sending message",
+  "@messageTransmissionError": {
+    "description": "Snackbar upon message transmission error"
+  },
+  "reactionsBottomSheetTitle" : "{count, plural, one{1 reaction} other{{count} reactions }}",
+  "@reactionsBottomSheetTitle" : {
+    "description" : "Title of reactions bottom sheet in chat",
+    "placeholders": {
+        "count": {}
+    }
+  },
+  "replyToMessageOption": "Reply",
+  "@replyToMessageOption": {
+    "description": "Option label to reply to a chat message"
+  },
+  "messageCopied": "Message copied",
+  "@messageCopied": {
+    "description": "Snackbar message to confirm that a message text has been copied to clipboard"
+  },
+  "messageDeleted": "Message deleted",
+  "@messageDeleted": {
+    "description": "Text displayed in the replied bubble when a message has been deleted after receiving a reply"
+  },
+  "messageEdited": "Edited",
+  "@messageEdited": {
+    "description": "Text placed next to a chat message that has been edited after it was sent."
+  },
+  "replyToUser": "Reply to {name}",
+  "@replyToUser": {
+    "description": "Text above a reply bubble in the chat",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "specialChatHint": "Give us feedback !",
+  "@specialChatHint": {
+    "description": "Hint of input field in special chat"
+  },
+  "eventGalleryTab": "Gallery",
+  "@eventGalleryTab": {
+    "description": "Name of gallery tab in Event screen"
+  },
+  "mediaInvalidFileType": "This type of file isn't supported",
+  "@mediaInvalidFileType": {
+    "description": "Error message shown in snackbar when the user tries to upload/send a file of unsupported type."
+  },
+  "mediaVideoTooLong": "You can't share videos longer than {maxDuration} minutes.",
+  "@mediaVideoTooLong": {
+    "description": "Error message shown in snackbar when the user tries to upload a video longer than the maximum autorised.",
+    "placeholders": {
+      "maxDuration": {}
+    }
+  },
+  "mediaUploadingNotificationTitle": "Upload in progress",
+  "@mediaUploadingNotificationTitle": {
+    "description": "Title of foregroud service notficiation displayed during media upload"
+  },
+  "mediaUploadingNotificationBody": "Keep the app open or in the background for it to finish.",
+  "@mediaUploadingNotificationBody": {
+    "description": "Body of foregroud service notficiation displayed during media upload"
+  },
+  "uploadFailed": "Failed to upload file",
+  "@uploadFailed": {
+    "description": "Snackbar message when a file fails to upload"
+  },
+  "setAsCoverImage": "Set as cover",
+  "@setAsCoverImage": {
+    "description": "Text of menu button to define a gallery image as the cover image of the event"
+  },
+  "removeFromCover": "Remove from cover",
+  "@removeFromCover": {
+    "description": "Text of menu button to remove the gallery image used as cover picture from the cover"
+  },
+  "deleteMedia": "Delete this element?",
+  "@deleteMedia": {
+    "description": "Dialog title to ask for confirmation before deleting of a media element"
+  },
+  "fileDeleted": "File deleted",
+  "@fileDeleted": {
+    "description": "Snackbar message to confirm deletion of a picture"
+  },
+  "deleteMediaConfirm": "Yes, delete for everyone",
+  "@deleteMediaConfirm": {
+    "description": "Dialog option to confirm deletion of a media element"
+  },
+  "deleteFailed": "Delete failed, please try again",
+  "@deleteFailed": {
+    "description": "Snackbar message on file delete error"
+  },
+  "emptyGalleryMessage": "Add media by clicking +",
+  "@emptyGalleryMessage": {
+    "description": "Placeholder text when event gallery is empty"
+  },
+  "downloadComplete": "Download complete",
+  "@downloadComplete": {
+    "description": "Text when media download and local save have completed succesfully"
+  },
+  "downloadFailed": "Download failed",
+  "@downloadFailed": {
+    "description": "Text when media download or local save has failed"
+  },
+  "mediaPlatformExceptionDialogTitle": "Oops!",
+  "@mediaPlatformExceptionDialogTitle": {
+    "description": "Title of dialog when the user clicks on the gallery button to upload a photo having denied access to the app."
+  },
+  "mediaPlatformExceptionDialogContentCamera": "It seems you have already denied Weavus access to your camera. Go to your settings to change this.",
+  "@mediaPlatformExceptionDialogContentCamera": {
+    "description": "Content of dialog when the user clicks on the gallery button to upload a photo from camera having denied access to the app."
+  },
+  "mediaPlatformExceptionDialogContentGallery": "It seems you have already denied Weavus access to your gallery. Go to your settings to change this.",
+  "@mediaPlatformExceptionDialogContentGallery": {
+    "description": "Content of dialog when the user clicks on the gallery button to upload a photo from gallery having denied access to the app."
+  },
+  "mediaPlatformExceptionOpenSettings": "Open app settings",
+  "@mediaPlatformExceptionOpenSettings": {
+    "description": "Action label of above dialog to open app settings."
+  },
+  "expenseDeleted": "Expense deleted",
+  "@expenseDeleted": {
+    "description": "Snackbar message on successful expense delete"
+  },
+  "expenseDeleteFailed": "Expense delete failed",
+  "@expenseDeleteFailed": {
+    "description": "Snackbar message on failed expense delete"
+  },
+  "createThisTransfer": "Create this transfer?",
+  "@createTThisTransfer": {
+    "description": "Dialog title for 1-click reimbursement"
+  },
+  "transferCreated": "Transfer created",
+  "@transferCreated": {
+    "description": "Snackbar message on successful transfer creation"
+  },
+  "transferCreationFailed": "Error creating transfer",
+  "@transferCreationFailed": {
+    "description": "Snackbar message on failed transfer creation"
+  },
+  "transferTitle": "Transfer",
+  "@transferTitle": {
+    "description": "Title of expenses created automatically when clicking on a transfer"
+  },
+  "transferString": "{senderName} sent {amount} to {receiverName}",
+  "@transferString": {
+    "description": "Text to describe a transfer where the user receives money",
+    "placeholders": {
+      "senderName": {},
+      "receiverName": {},
+      "amount": {}
+    }
+  },
+  "expenseTypeExpense": "Expense",
+  "@expenseTypeExpense": {
+    "description": "Name of expense type for a standard group expense"
+  },
+  "expenseTypeIncome": "Income",
+  "@expenseTypeIncome": {
+    "description": "Name of expense type for a group income"
+  },
+  "expenseTypeTransfer": "Transfer",
+  "@expenseTypeTransfer": {
+    "description": "Name of expense type for a money transfer from one person to at least one other"
+  },
+  "paidBy": "Paid by {name}",
+  "@paidBy": {
+    "description": "Text informing of who has paid the expense",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "expenseReceivedBy": "Received by {name}",
+  "@paidBy": {
+    "description": "Text informing of who has received the income",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "yourTotalCost": "Your total cost",
+  "@yourTotalCost": {
+    "description": "Label text for the user's total cost"
+  },
+  "yourBalance": "Your balance",
+  "@yourBalance": {
+    "description": "Label text for the user's balance"
+  },
+  "expenseEventCurrencyHeader": "Default currency:",
+  "@expenseEventCurrencyHeader": {
+    "description": "Text above button to select event currency"
+  },
+  "expenseEventCurrencyBottom": "You can change while there isn't any expense.",
+  "@expenseEventCurrencyHeader": {
+    "description": "Text below button to select event currency"
+  },
+  "accountsBalanced": "Accounts are balanced ⚖️",
+  "@accountsBalanced": {
+    "description": "Text to show instead of transfers when there are none to make, meaning the accounts are balanced."
+  },
+  "balances": "Balances",
+  "@balances": {
+    "description": "Name of balances sub-tab in expenses tab"
+  },
+  "transfers": "Transfers",
+  "@transfers": {
+    "description": "Name of transfers section in balances sub-tab in expenses tab"
+  },
+  "expenseCreationFailed": "Could not create expense",
+  "@expenseCreationFailed": {
+    "description": "Snackbar message on failed expense creation"
+  },
+  "expenseUpdateFailed": "Failed to update expense",
+  "@expenseUpdateFailed": {
+    "description": "Snackbar message on failed expense update"
+  },
+  "newExpense": "New expense",
+  "@newExpense": {
+    "description": "AppBar title when creating a new expense"
+  },
+  "editExpense": "Edit expense",
+  "@editExpense": {
+    "description": "AppBar title when editing an expense"
+  },
+  "expenseAmount": "Amount",
+  "@expenseAmount": {
+    "description": "Decoration text to edit expense amount"
+  },
+  "expenseCurrencySearchHint": "Search for a currency",
+  "@expenseCurrencySearchHint": {
+    "description": "Search bar hint for currency picker"
+  },
+  "expenseRateLabel" : "Rate (1 {source} in {target})",
+  "@expenseRateLabel" : {
+    "description" : "Label of textfield to edit exchange rate",
+    "placeholders": {
+        "source": {},
+        "target": {}
+    }
+  },
+  "expenseAfterConversionLabel": "After conversion",
+  "@expenseAfterConversionLabel": {
+    "description": "Label for text representing expense amount after conversion to event currency"
+  },
+  "expenseDate": "Date",
+  "@expenseDate": {
+    "description": "Text in front of the button to select expense date"
+  },
+  "hideExpenseOption": "Hide to uninvolved people",
+  "@hideExpenseOption": {
+    "description": "Checkox label to hide an expense to people not involved in it"
+  },
+  "hiddenExpenseDialogTitle": "Create an expense hidden to yourself?",
+  "@hiddenExpenseDialogTitle": {
+    "description": "Title of dialog when the user attemps to create a hidden expense that he won't be able to see"
+  },
+  "hiddenExpenseDialogCancel": "No, cancel",
+  "@hiddenExpenseDialogCancel": {
+    "description": "Cancel action label in the dialog when the user attemps to create a hidden expense that he won't be able to see"
+  },
+  "hiddenExpenseDialogConfirm": "Yes, I confirm",
+  "@hiddenExpenseDialogConfirm": {
+    "description": "Confirm action label in the dialog when the user attemps to create a hidden expense that he won't be able to see"
+  },
+  "beneficiaries": "Beneficiaries",
+  "@beneficiaries": {
+    "description": "Section title in expense form to edit beneficiaries"
+  },
+  "eventAddedToCalendar": "Added to calendar",
+  "@eventAddedToCalendar": {
+    "description": "Snackbar message when event has been added to device calendar"
+  },
+  "errorAddingEventToCalendar": "Error adding event to calendar",
+  "@errorAddingEventToCalendar": {
+    "description": "Snackbar error message when adding event to device calendar failed"
+  },
+  "noCalendarPermission": "Lack permission to edit calendar",
+  "@noCalendarPermission": {
+    "description": "Snackbar error message when the user denied permission to edit device calendar"
+  },
+  "addToCalendar": "Add to calendar",
+  "@addToCalendar": {
+    "description": "Button label to add event to device calendar"
+  },
+  "addedToCalendar": "Add to calendar",
+  "@addedToCalendar": {
+    "description": "Disabled button label when event has already been added to the device calendar"
+  },
+  "autoSyncAlertTitle": "Add confirmed events automatically?",
+  "@autoSyncAlertTitle": {
+    "description": "Title of AlertDialog asking the user if he or she wants to always add confirmed events to calendar"
+  },
+  "autoSyncAlertContent": "You can edit this option anytime on your profile page",
+  "@autoSyncAlertContent": {
+    "description": "Content of AlertDialog asking the user if he or she wants to always add confirmed events to calendar"
+  },
+  "autoSyncOnlyThisEvent": "No, only this event",
+  "@autoSyncOnlyThisEvent": {
+    "description": "Negative option of the above dialog: the user does not want automatic calendar sync"
+  },
+  "autoSyncOptionLabel": "Add confirmed events to device calendar automatically",
+  "@autoSyncOptionLabel": {
+    "description": "Label of option in profile page to toggle autosync with device calendar"
+  },
+  "pollsPlaceholder": "Polls and lists will appear here ✅",
+  "@pollsPlaceholder": {
+    "description": "Placeholder text for polls tab within event screen, when the event has no poll."
+  },
+  "pollCreateTitle": "What do you want to create ?",
+  "@pollCreateTitle": {
+    "description": "Text above the list of possible poll types (standard, todo, etc) asking the user which one he wants to create"
+  },
+  "pollCreateStandard": "Poll",
+  "@pollCreateStandard": {
+    "description": "Option to create a standard poll (see pollCreateTitle)"
+  },
+  "pollCreateTodo": "List",
+  "@pollCreateTodo": {
+    "description": "Option to create a checkable list (see pollCreateTitle). Also called todo to avoid ambiguity and because that's the main use case."
+  },
+  "pollFormTitle": "New poll",
+  "@pollFormTitle": {
+    "description": "Appbar title of screen to create a standard poll"
+  },
+  "pollFormQuestionLabel": "Question",
+  "@pollFormQuestionLabel": {
+    "description": "Label of field to enter poll title/question"
+  },
+  "pollFormQuestionHint": "Ask a question",
+  "@pollFormQuestionHint": {
+    "description": "Hint of field to enter poll title/question"
+  },
+  "pollFormOptionsLabel": "Options",
+  "@pollFormOptionsLabel": {
+    "description": "Label of section with fields to enter poll options"
+  },
+  "pollFormOptionHint": "+ Add",
+  "@pollFormOptionHint": {
+    "description": "Hint of field to create new poll option"
+  },
+  "pollFormMultipleChoiceLabel": "Allow multiple answers",
+  "@pollFormMultipleChoiceLabel": {
+    "description": "Label of switch to allow or not multiple choices in poll form"
+  },
+  "pollDetailsScreenTitle": "Poll details",
+  "@pollDetailsScreenTitle": {
+    "description": "Appbar title of screen with poll details"
+  },
+  "pollDeleteDialogTitleStandard": "Delete this poll?",
+  "@pollDeleteDialogTitle": {
+    "description": "Title of confirmation dialog that appears when the user clicks on Delete in the standard poll screen"
+  },
+  "pollDeleteDialogTitleTodo": "Delete this list?",
+  "@pollDeleteDialogTitleTodo": {
+    "description": "Title of confirmation dialog that appears when the user clicks on Delete in the todo list screen"
+  },
+  "pollDeleteDialogContent": "All of its data will be erased and lost to all users",
+  "@pollDeleteDialogContent": {
+    "description": "Content of confirmation dialog that appears when the user clicks on Delete in the poll screen"
+  },
+  "pollDeleteDialogConfirm": "Yes, delete",
+  "@pollDeleteDialogConfirm": {
+    "description": "Label of confirm button of dialog that appears when the user clicks on Delete in the poll screen"
+  },
+  "pollSeeDetails": "See details",
+  "@pollSeeDetails": {
+    "description": "Label of button to open poll details screen"
+  },
+  "pollNumWhoVoted" : "{count, plural, zero{No one has voted out of {total}} one{1/{total} has voted} other{{count}/{total} have voted}}",
+  "@pollNumWhoVoted" : {
+    "description" : "Text in poll details screen stating how many people voted out of countTotal",
+    "placeholders": {
+        "count": {},
+        "total": {}
+    }
+  },
+  "pollOptionNumVotes" : "{count, plural, zero{0 vote} one{1 vote} other{{count} votes}}",
+  "@pollOptionNumVotes" : {
+    "description" : "Text in poll option details stating the number of votes for that option",
+    "placeholders": {
+        "count": {}
+    }
+  },
+  "pollCreatedBy": "Created by {name}",
+  "@pollCreatedBy": {
+    "description": "Text stating who created the poll",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pollOptionDeleteDialogTitle": "Delete option {name}?",
+  "@pollOptionDeleteDialogTitle": {
+    "description": "Content of dialog to delete an option,",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pollOptionDeleteDialogContent" : "{count, plural, one{1 vote} other{{count} votes}} will be lost",
+  "@pollOptionDeleteDialogContent" : {
+    "description" : "Content of dialog to delete an option, warning that the user that the votes on that option will be lost",
+    "placeholders": {
+        "count": {}
+    }
+  },
+  "pollTodoScreenTitle": "List details",
+  "@pollTodoScreenTitle": {
+    "description": "Appbar title of screen with list details"
+  },
+  "pollTodoCreateDialogTitle": "New list",
+  "@pollTodoCreateDialogTitle": {
+    "description": "Title of dialog to create a new (todo) list"
+  },
+  "pollTodoRenameDialogTitle": "Rename the list",
+  "@pollTodoRenameDialogTitle": {
+    "description": "Title of dialog to rename a (todo) list"
+  },
+  "pollTodoCreateDialogHint": "List name",
+  "@pollTodoCreateDialogHint": {
+    "description": "Hint of text field to set the name of the new list to be created"
+  },
+  "pollTodoAddMyself": "Add me",
+  "@pollTodoAddMyself": {
+    "description": "Label of button to add the current user to a todo item"
+  },
+  "pollTodoAddOther": "Add someone else",
+  "@pollTodoAddOther": {
+    "description": "Label of button to add another user to a todo item (only for admins)"
+  },
+  "pollTodoAddToItemBottomSheetTitle": "Add to {item}",
+  "@notificationsNewEvent": {
+    "description": "Bottom sheet title when adding another user to a todo list item",
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pollTodoAssignTitle": "Assign to",
+  "@pollTodoAssignTitle": {
+    "description": "Title of dialog to assign a todo item to a user"
+  },
+  "pollTodoAssignNonAdmin": "You don't have admin rights, you can only assign items to yourself",
+  "@pollTodoAssignNonAdmin": {
+    "description": "Text that appears in the dialog to assign a todo item to users in the case he doesn't have admin rights"
+  },
+  "notificationsNewEvent": "{name} invited you",
+  "@notificationsNewEvent": {
+    "description": "Body of notification upon receiving a new invitation",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "notificationsNewGroup": "{name} added you",
+  "@notificationsNewGroup": {
+    "description": "Body of notification upon receiving a new invitation",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "notificationsGroupRenamed": "{name} renamed the group",
+  "@notificationsGroupRenamed": {
+    "description": "Body of notification when a group was renamed",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "notificationsNewMedia": "{name} added {number} elements to the gallery",
+  "@newMedia": {
+    "description": "Body of notification upon upload of media by other users",
+    "placeholders": {
+      "name": {},
+      "number": {}
+    }
+  },
+  "eventsNotificationChannelName": "Events",
+  "@eventsNotificationChannelName": {
+    "description": "Name of Android notifications channel for notifications related to events other than new messages in the chats"
+  },
+  "chatsNotificationChannelName": "Chats",
+  "@chatsNotificationChannelName": {
+    "description": "Name of Android notifications channel for notifications related to new chats messages"
+  }
+}

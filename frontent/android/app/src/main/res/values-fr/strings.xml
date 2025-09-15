@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notify_event_created_title">Nouvelle invitation à un évènement</string>
+    <string name="notify_event_updated_title">Evènement mis à jour</string>
+    <string name="notify_event_deleted_title">Evènement annulé</string>
+    <string name="notify_new_media_title">De nouvelles photos ou vidéos ont été postées</string>
+</resources>

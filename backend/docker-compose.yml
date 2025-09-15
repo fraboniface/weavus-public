@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+
+  app:
+    platform: linux/amd64
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - TESTING=False
+      - DATABASE_URL=postgresql://soda:my_pwd@db:5432/soda_dev
+      - AUTHJWT_SECRET_KEY=83636313102e19c6d1126e655e8bdc3804e7bcad7a247a56c733db4178e7c6bf
+      - GOOGLE_APPLICATION_CREDENTIALS=google_credentials.json
+      - S3_CREDENTIALS=s3_credentials.json
+      - TWILIO_CREDENTIALS=twilio_trial_credentials.json
+      - SMS_OTP_ACTIVATED=False
+    volumes:
+      - .:/app
+    command: uvicorn src.main:app --reload --reload-include src --reload-exclude tests --reload-exclude scripts --host 0.0.0.0 --port 5000
+    depends_on:
+      - db
+
+  db:
+    platform: linux/amd64
+    image: postgres:15
+    ports:
+      - '5432:5432'
+    environment:
+      - POSTGRES_USER=soda
+      - POSTGRES_PASSWORD=my_pwd
+      - POSTGRES_DB=soda_dev
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+
+volumes:
+  postgres_data:

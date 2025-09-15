@@ -1,0 +1,13 @@
+/* 
+  InfoPlist.strings
+  Runner
+
+  Created by Jules on 08/02/2024.
+  
+*/
+	"NSCalendarsUsageDescription" = "Accéder et modifier ton calendrier pour ajouter tes évènements Weavus et les garder synchronisés."
+	"NSCalendarsFullAccessUsageDescription" = "Acceder et modifier tes calendriers pour ajouter tes évènements Weavus et les garder synchronisés."
+	"NSContactsUsageDescription" = "Envoyer les numéros de téléphone de tes contacts au serveur Weavus pour les associer à des comptes utilisateurs existants. Weavus ne garde pas en mémoire ces numéros."
+	"NSPhotoLibraryUsageDescription" = "Partager tes photos et vidéos avec tes amis."
+	"NSCameraUsageDescription" = "Partager des photos et vidéos directement depuis l'appareil photo."
+	"NSMicrophoneUsageDescription" = "Partager des vidéos et des clips audios"
